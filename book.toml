@@ -4,4 +4,4 @@ authors = ["youichi-io"]
 language = "en"
 
 [output.html]
-repository-url = "https://github.com/youichi-io/test-mdbook"
+git-repository-url = "https://github.com/youichi-io/test-mdbook"
