@@ -5,4 +5,3 @@ language = "en"
 
 [output.html]
 repository-url = "https://github.com/youichi-io/test-mdbook"
-additional-css = ["theme/custom.css"]
